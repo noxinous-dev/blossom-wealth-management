@@ -21,7 +21,7 @@
 
 @layer utilities {
   .animate-on-scroll {
-    @apply opacity-0 translate-y-3;
+    @apply translate-y-3;
   }
 
   .animate-on-scroll.visible {

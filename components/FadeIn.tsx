@@ -15,6 +15,12 @@ export default function FadeIn({
     const el = ref.current;
     if (!el) return;
 
+    // Show content immediately if IntersectionObserver isn't available
+    if (typeof IntersectionObserver === "undefined") {
+      el.classList.add("visible");
+      return;
+    }
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -22,7 +28,7 @@ export default function FadeIn({
           observer.unobserve(el);
         }
       },
-      { threshold: 0.1 }
+      { threshold: 0.05, rootMargin: "0px 0px -40px 0px" }
     );
 
     observer.observe(el);

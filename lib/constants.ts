@@ -71,21 +71,29 @@ export const HERO_SLIDES = [
     tagline: "GET ADVICE BASED ON WHAT'S BEST FOR YOU",
     cta: "Discover the Difference",
     href: "/difference/planning",
+    image: "/images/hero/bay-area-day.png",
+    imageAlt: "San Francisco Bay Area skyline",
   },
   {
     tagline: "KNOWING WHAT YOU'RE PAYING FOR",
     cta: "What Is Financial Fitness",
     href: "/difference/investment",
+    image: "/images/hero/bay-area-night.png",
+    imageAlt: "San Francisco and Bay Bridge at night",
   },
   {
     tagline: "INVESTING IN YOUR GOALS",
     cta: "Discover Blossom Advantage",
     href: "/approach/philosophy",
+    image: "/images/hero/tahoe-twilight.png",
+    imageAlt: "Lake Tahoe at twilight",
   },
   {
     tagline: "RETIRING FORWARD INTO A NEW LIFE",
     cta: "Explore Family Office Services",
     href: "/approach/family-office",
+    image: "/images/hero/tahoe-emerald-bay.png",
+    imageAlt: "Emerald Bay, Lake Tahoe",
   },
 ] as const;
 
